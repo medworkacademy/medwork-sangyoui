@@ -1258,6 +1258,13 @@
     .logo span:not(.logo-name) { justify-self: start; }
   }
 </style>
+<style>
+  /* 重複したCSSでお問い合わせ欄（白背景）の見出しとボタンが白くなるのを打ち消す（2026-11-22） */
+  #cta { background: #fff; border-top: 1px solid var(--gray-line); }
+  #cta .section-title { color: var(--ink); }
+  #cta .btn-primary { background: #5149a3; color: #fff !important; }
+  #cta .btn-primary:hover { background: #433c8c; }
+</style>
 </head>
 <body>
 
