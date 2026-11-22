@@ -15,6 +15,10 @@
 <meta name="description" content="大阪の嘱託・顧問産業医事務所。職場巡視・衛生委員会・健診後の就業判定からメンタルヘルス対応まで、精神科医である産業医が、毎月の関わりを通じて人事・管理職とともに企業を支えます。嘱託産業医契約 88,000円（税込）〜／月。">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://medwork-sangyoui.jp/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="大阪の産業医｜嘱託・顧問契約とメンタルヘルス支援｜メドワーク産業医事務所">
 <meta property="og:description" content="大阪の嘱託・顧問産業医事務所。職場巡視・衛生委員会・健診後の就業判定からメンタルヘルス対応まで、精神科医である産業医が、毎月の関わりを通じて人事・管理職とともに企業を支えます。嘱託産業医契約 88,000円（税込）〜／月。">
 <meta property="og:url" content="https://medwork-sangyoui.jp/">
@@ -1137,6 +1141,7 @@
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
   "@id": "https://medwork-sangyoui.jp/#organization",
+  "logo": "https://medwork-sangyoui.jp/images/logo-mark-512.png",
   "name": "メドワーク産業医事務所",
   "url": "https://medwork-sangyoui.jp/",
   "description": "精神科医が産業医を務める大阪の産業医事務所。企業のメンタルヘルス対応、休職・復職の産業医面談（復職判定）、嘱託産業医契約、スポット面談、管理職向けラインケア研修に対応。大阪府内中心・オンラインで全国対応。",
@@ -1217,13 +1222,25 @@
   ]
 }
 </script>
+<style>
+  /* ロゴマーク（2026-11-22追加）：マークと文字を横に並べる */
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo-mark { display: block; width: 36px; height: 36px; flex: none; }
+  /* スマホ：横並びだと肩書きが細く折り返されるため、マークの右に肩書きと事務所名を2段で重ねる */
+  @media (max-width: 768px) {
+    .logo { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10px; row-gap: 2px; }
+    .logo-mark { width: 28px; height: 28px; grid-row: 1 / span 2; }
+    .logo span:not(.logo-name) { justify-self: start; }
+  }
+</style>
 </head>
 <body>
 
 <!-- HEADER -->
 <header>
   <a href="/" class="logo">
-    <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
+  <img src="/images/logo-mark.svg" alt="" class="logo-mark" width="36" height="36">
+  <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
   </a>
   <nav>
     <a href="/service/advisor/">産業医契約</a>

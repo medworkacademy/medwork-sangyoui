@@ -15,6 +15,10 @@
 <meta name="description" content="メドワーク産業医事務所代表・菅谷真之のプロフィール。精神保健指定医・日本医師会認定産業医。精神科外来25年以上の臨床経験と産業医の両方の視点で企業をサポート。">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://medwork-sangyoui.jp/profile/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="代表医師プロフィール｜精神科医・産業医｜メドワーク産業医事務所">
 <meta property="og:description" content="メドワーク産業医事務所代表・菅谷真之のプロフィール。精神保健指定医・日本医師会認定産業医。精神科外来25年以上の臨床経験と産業医の両方の視点で企業をサポート。">
 <meta property="og:type" content="website">
@@ -785,13 +789,25 @@
   "description": "精神科臨床25年以上。医療法人サヂカム会 三国丘病院で医局長、のちに副院長・理事を務めたのち、大手製造業より招聘を受け産業医として活動。製造業・食品業・IT業など業種を問わず、メンタル不調、休職・復職対応、再発予防、管理職支援に重点を置く。年間500件超の産業医面談を実施。"
 }
 </script>
+<style>
+  /* ロゴマーク（2026-11-22追加）：マークと文字を横に並べる */
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo-mark { display: block; width: 36px; height: 36px; flex: none; }
+  /* スマホ：横並びだと肩書きが細く折り返されるため、マークの右に肩書きと事務所名を2段で重ねる */
+  @media (max-width: 768px) {
+    .logo { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10px; row-gap: 2px; }
+    .logo-mark { width: 28px; height: 28px; grid-row: 1 / span 2; }
+    .logo span:not(.logo-name) { justify-self: start; }
+  }
+</style>
 </head>
 <body>
 
 <!-- HEADER -->
 <header>
   <a href="/" class="logo">
-    <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
+  <img src="/images/logo-mark.svg" alt="" class="logo-mark" width="36" height="36">
+  <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
   </a>
   <nav>
     <a href="/service/advisor/">産業医契約</a>

@@ -15,6 +15,10 @@
 <meta name="description" content="産業医の料金は「契約形態×事業場規模×対応範囲」で決まります。嘱託産業医契約・顧問契約（50人未満／既存産業医がいる企業のメンタルヘルス支援）・復職面談パッケージ・スポット面談・研修の違いと選び方を、大阪の精神科医×産業医が整理します。">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://medwork-sangyoui.jp/fee/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="産業医の料金はどう決まる？契約形態の選び方｜メドワーク産業医事務所">
 <meta property="og:description" content="産業医の料金は「契約形態×事業場規模×対応範囲」で決まります。スポット面談・嘱託契約・研修の違いと選び方を整理します。大阪・オンライン対応可。">
 <meta property="og:type" content="website">
@@ -912,13 +916,25 @@
   ]
 }
 </script>
+<style>
+  /* ロゴマーク（2026-11-22追加）：マークと文字を横に並べる */
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo-mark { display: block; width: 36px; height: 36px; flex: none; }
+  /* スマホ：横並びだと肩書きが細く折り返されるため、マークの右に肩書きと事務所名を2段で重ねる */
+  @media (max-width: 768px) {
+    .logo { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10px; row-gap: 2px; }
+    .logo-mark { width: 28px; height: 28px; grid-row: 1 / span 2; }
+    .logo span:not(.logo-name) { justify-self: start; }
+  }
+</style>
 </head>
 <body>
 
 <!-- HEADER -->
 <header>
   <a href="/" class="logo">
-    <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
+  <img src="/images/logo-mark.svg" alt="" class="logo-mark" width="36" height="36">
+  <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
   </a>
   <nav>
     <a href="/service/advisor/">産業医契約</a>

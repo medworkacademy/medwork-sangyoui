@@ -15,6 +15,10 @@
 <meta name="description" content="大阪でメンタルヘルス対応を重視して産業医を選ぶ場合は、精神科領域の臨床経験に加え、休職・復職の就業判断、主治医との連携、人事・管理職への助言といった産業医実務の経験も確認を。6つの確認ポイントと料金を整理します。">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://medwork-sangyoui.jp/guide/osaka-mental-health-sangyoui/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="大阪でメンタルヘルスに強い産業医を探すには｜選び方6つのポイント｜メドワーク産業医事務所">
 <meta property="og:description" content="大阪でメンタルヘルス対応を重視して産業医を選ぶ場合は、精神科領域の臨床経験に加え、休職・復職の就業判断、主治医との連携、人事・管理職への助言といった産業医実務の経験も確認を。6つの確認ポイントと料金を整理します。">
 <meta property="og:type" content="article">
@@ -858,13 +862,25 @@
   "inLanguage": "ja"
 }
 </script>
+<style>
+  /* ロゴマーク（2026-11-22追加）：マークと文字を横に並べる */
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo-mark { display: block; width: 36px; height: 36px; flex: none; }
+  /* スマホ：横並びだと肩書きが細く折り返されるため、マークの右に肩書きと事務所名を2段で重ねる */
+  @media (max-width: 768px) {
+    .logo { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10px; row-gap: 2px; }
+    .logo-mark { width: 28px; height: 28px; grid-row: 1 / span 2; }
+    .logo span:not(.logo-name) { justify-self: start; }
+  }
+</style>
 </head>
 <body class="guide">
 
 <!-- HEADER -->
 <header>
   <a href="/" class="logo">
-    <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
+  <img src="/images/logo-mark.svg" alt="" class="logo-mark" width="36" height="36">
+  <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
   </a>
   <nav>
     <a href="/service/advisor/">産業医契約</a>
