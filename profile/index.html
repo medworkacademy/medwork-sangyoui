@@ -793,6 +793,13 @@
   /* ロゴマーク（2026-11-22追加）：マークと文字を横に並べる */
   .logo { display: flex; align-items: center; gap: 10px; }
   .logo-mark { display: block; width: 36px; height: 36px; flex: none; }
+  /* メニューの「ストレスチェック／再分析」は2段で表示する */
+  nav a.nav-2line { line-height: 1.25; text-align: center; }
+  /* 8項目が1行に収まるのはレイアウト幅1055px以上。スクロールバー幅を見込み1075pxまでハンバーガーにする */
+  @media (min-width: 769px) and (max-width: 1075px) {
+    nav { display: none; }
+    .hamburger { display: flex; }
+  }
   /* スマホ：横並びだと肩書きが細く折り返されるため、マークの右に肩書きと事務所名を2段で重ねる */
   @media (max-width: 768px) {
     .logo { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10px; row-gap: 2px; }
@@ -813,6 +820,7 @@
     <a href="/service/advisor/">産業医契約</a>
     <a href="/service/spot/"><span class="nowrap-unit">スポット</span>面談</a>
     <a href="/service/training/">研修</a>
+    <a href="/academy/" class="nav-2line">ストレスチェック<br>再分析</a>
     <a href="/fee/">料金</a>
     <a href="/profile/" class="active"><span class="nowrap-unit">プロフィール</span></a>
     <a href="/contact/" class="btn-nav-cta">お問い合わせ</a>
@@ -824,6 +832,7 @@
   <a href="/service/advisor/">産業医契約</a>
   <a href="/service/spot/"><span class="nowrap-unit">スポット</span>面談</a>
   <a href="/service/training/">研修</a>
+  <a href="/academy/">ストレスチェック再分析</a>
   <a href="/fee/">料金</a>
   <a href="/profile/"><span class="nowrap-unit">プロフィール</span></a>
   <a href="/contact/" class="mobile-menu-cta">お問い合わせ</a>
