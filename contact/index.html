@@ -12,7 +12,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>お問い合わせ｜メドワーク産業医事務所</title>
-<meta name="description" content="産業医契約（嘱託・顧問）・スポット面談・ラインケア研修のお問い合わせはこちら。スポット面談は初回30分無料。大阪府内・オンライン全国対応。">
+<meta name="description" content="嘱託産業医契約・顧問契約、スポット面談、研修・講話のご相談を承ります。訪問は大阪府内、オンラインは全国対応。">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://medwork-sangyoui.jp/contact/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -20,985 +20,142 @@
 <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="お問い合わせ｜メドワーク産業医事務所">
-<meta property="og:description" content="産業医契約（嘱託・顧問）・スポット面談・ラインケア研修のお問い合わせはこちら。スポット面談は初回30分無料。大阪府内・オンライン全国対応。">
+<meta property="og:description" content="嘱託産業医契約・顧問契約、スポット面談、研修・講話のご相談を承ります。訪問は大阪府内、オンラインは全国対応。">
 <meta property="og:url" content="https://medwork-sangyoui.jp/contact/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="メドワーク産業医事務所">
 <meta property="og:image" content="https://medwork-sangyoui.jp/ogp.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&display=swap">
-<style>
-  /* ===== RESET & BASE ===== */
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; overflow-x: hidden; }
-  body {
-    font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif;
-    font-size: 17px;
-    line-height: 1.85;
-    color: #2c2c2c;
-    background: #fff;
-    overflow-x: hidden;
-  }
-  img { max-width: 100%; }
-  a { color: inherit; text-decoration: none; }
-
-  /* ===== COLORS ===== */
-  :root {
-    --navy:      #1a3557;
-    --navy-dark: #122540;
-    --teal:      #2a7a8c;
-    --teal-light:#e8f4f7;
-    --accent:    #B04A3A;
-    --gray-bg:   #f7f8fa;
-    --gray-line: #e0e4ea;
-    --text-sub:  #666;
-  }
-
-  /* ===== HEADER / NAV ===== */
-  header {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    background: var(--navy);
-    padding: 0 32px;
-    height: 72px;
-    display: flex; align-items: center; justify-content: space-between;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.18);
-  }
-  .logo {
-    color: #fff;
-    font-size: 17px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    white-space: nowrap;
-  }
-  /* ロゴはトップへのリンク。押せることが分かるよう、hoverで事務所名だけ少し薄くする
-     （肩書きバッジは小さい文字なので、コントラストを落とさないよう対象外にする） */
-  .logo .logo-name { transition: opacity 0.2s; }
-  .logo:hover .logo-name { opacity: 0.8; }
-  .logo span {
-    display: inline-block;
-    background: var(--teal);
-    color: #fff;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 2px 10px;
-    border-radius: 3px;
-    margin-right: 10px;
-    letter-spacing: 0.06em;
-    vertical-align: middle;
-  }
-
-  /* 事務所名はバッジではなくサイト名として表示する（.logo span のバッジ指定を打ち消す）。
-     折り返し禁止だけを効かせ、狭い画面で末尾1文字が孤立しないようにする */
-  .logo span.logo-name {
-    display: inline; background: none; color: inherit; font-size: inherit;
-    font-weight: inherit; padding: 0; margin: 0; border-radius: 0;
-    letter-spacing: inherit; vertical-align: baseline; white-space: nowrap;
-  }
-  nav { display: flex; gap: 28px; }
-  nav a {
-    color: rgba(255,255,255,0.85);
-    font-size: 15px;
-    font-weight: 500;
-    letter-spacing: 0.03em;
-    padding: 4px 0;
-    border-bottom: 2px solid transparent;
-    transition: all 0.2s;
-  }
-  nav a:hover { color: #fff; border-bottom-color: var(--teal); }
-  nav a.active { color: #fff; border-bottom-color: var(--teal); }
-  .btn-nav-cta {
-    background: var(--accent);
-    color: #fff !important;
-    padding: 8px 18px;
-    border-radius: 4px;
-    font-weight: 700;
-    font-size: 14px;
-    border-bottom: none !important;
-  }
-  .btn-nav-cta:hover { background: #9B4133; border-bottom: none !important; }
-
-  /* ===== SECTIONS COMMON ===== */
-  section { padding: 96px 0; }
-  .container { max-width: 900px; margin: 0 auto; padding: 0 32px; }
-  .section-label {
-    display: inline-block;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    color: var(--teal);
-    text-transform: uppercase;
-    margin-bottom: 12px;
-  }
-  .section-title {
-    font-size: 32px;
-    font-weight: 800;
-    color: var(--navy);
-    line-height: 1.4;
-    margin-bottom: 48px;
-  }
-  .section-title::after {
-    content: '';
-    display: block;
-    width: 40px;
-    height: 3px;
-    background: var(--teal);
-    margin-top: 14px;
-  }
-
-  /* ===== PAGE HERO ===== */
-  #page-hero {
-    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 55%, var(--teal) 100%);
-    padding: 140px 0 80px;
-    position: relative;
-    overflow: hidden;
-  }
-  #page-hero::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-  }
-  .hero-inner { position: relative; z-index: 1; }
-  .hero-tag {
-    display: inline-block;
-    background: rgba(255,255,255,0.15);
-    border: 1px solid rgba(255,255,255,0.35);
-    color: #fff;
-    font-size: 13px;
-    font-weight: 700;
-    padding: 5px 16px;
-    border-radius: 20px;
-    letter-spacing: 0.1em;
-    margin-bottom: 24px;
-  }
-  .hero-h1 {
-    font-size: 40px;
-    font-weight: 900;
-    color: #fff;
-    line-height: 1.3;
-    margin-bottom: 24px;
-  }
-  .hero-lead {
-    font-size: 17px;
-    color: rgba(255,255,255,0.85);
-    line-height: 1.9;
-  }
-
-  /* ===== WHAT YOU GET ===== */
-  #whatyouget { background: var(--gray-bg); }
-  .bullet-list { list-style: none; display: grid; gap: 12px; }
-  .bullet-list li {
-    padding-left: 22px;
-    position: relative;
-    font-size: 16px;
-    line-height: 1.8;
-  }
-  .bullet-list li::before {
-    content: '▶';
-    position: absolute; left: 0;
-    color: var(--teal);
-    font-size: 11px;
-    top: 5px;
-  }
-
-  /* ===== FLOW ===== */
-  #flow { background: #fff;
-    overflow-x: hidden; }
-  .flow-steps { display: grid; gap: 0; }
-  .flow-step {
-    display: flex;
-    gap: 24px;
-    align-items: flex-start;
-    padding: 28px 0;
-    border-bottom: 1px solid var(--gray-line);
-  }
-  .flow-step:last-child { border-bottom: none; }
-  .flow-num {
-    width: 48px; height: 48px;
-    background: var(--navy);
-    color: #fff;
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 18px; font-weight: 900;
-    flex-shrink: 0;
-  }
-  .flow-content h3 { font-size: 18px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
-  .flow-content p { font-size: 15px; line-height: 1.85; color: #444; }
-
-  /* ===== FORM ===== */
-  #form-section { background: var(--gray-bg); }
-  .form-wrap {
-    background: #fff;
-    overflow-x: hidden;
-    border-radius: 10px;
-    padding: 40px 44px;
-    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
-  }
-  .form-group { margin-bottom: 24px; }
-  .form-group label {
-    display: block;
-    font-size: 15px;
-    font-weight: 700;
-    color: var(--navy);
-    margin-bottom: 8px;
-  }
-  .form-group label .required {
-    background: var(--accent);
-    color: #fff;
-    font-size: 11px;
-    font-weight: 700;
-    padding: 2px 7px;
-    border-radius: 3px;
-    margin-left: 8px;
-    vertical-align: middle;
-  }
-  .form-group input,
-  .form-group select,
-  .form-group textarea {
-    width: 100%;
-    padding: 12px 16px;
-    border: 1px solid var(--gray-line);
-    border-radius: 6px;
-    font-size: 16px;
-    font-family: inherit;
-    color: #2c2c2c;
-    background: #fff;
-    overflow-x: hidden;
-    transition: border-color 0.2s;
-    appearance: none;
-  }
-  .form-group input:focus,
-  .form-group select:focus,
-  .form-group textarea:focus {
-    outline: none;
-    border-color: var(--teal);
-    box-shadow: 0 0 0 3px rgba(42,122,140,0.1);
-  }
-  .form-group textarea { resize: vertical; min-height: 120px; }
-  .form-group select {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 16px center;
-    padding-right: 40px;
-  }
-  .form-note {
-    font-size: 14px;
-    color: var(--text-sub);
-    margin-bottom: 28px;
-    line-height: 1.8;
-  }
-  .btn-submit {
-    width: 100%;
-    background: var(--accent);
-    color: #fff;
-    padding: 18px;
-    border: none;
-    border-radius: 6px;
-    font-size: 17px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    cursor: pointer;
-    box-shadow: 0 4px 16px rgba(176,74,58,0.35);
-    transition: all 0.2s;
-  }
-  .btn-submit:hover { background: #9B4133; transform: translateY(-1px); }
-
-  /* ===== FOOTER ===== */
-  footer {
-    background: var(--navy-dark);
-    color: rgba(255,255,255,0.5);
-    padding: 40px 32px 28px;
-    font-size: 14px;
-  }
-  .footer-grid {
-    max-width: 900px; margin: 0 auto;
-    display: grid; grid-template-columns: 1fr 1fr 1fr;
-    gap: 32px; margin-bottom: 32px; text-align: left;
-  }
-  .footer-col-title { font-size: 15px; font-weight: 700; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
-  .footer-bottom {
-    max-width: 900px; margin: 0 auto;
-    border-top: 1px solid rgba(255,255,255,0.1);
-    padding-top: 20px;
-    display: flex; justify-content: space-between; align-items: center;
-    flex-wrap: wrap; gap: 12px;
-  }
-  footer a { color: rgba(255,255,255,0.5); }
-  footer a:hover { color: rgba(255,255,255,0.8); }
-
-  .hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:4px; }
-  .hamburger span { display:block; width:24px; height:2px; background:#fff; border-radius:2px; }
-  /* ヘッダー(72px)を除いた画面高を上限とし、低い画面や横向きでも下端の項目に
-     届くようメニュー内を縦スクロールさせる */
-  .mobile-menu { display:none; position:fixed; top:72px; left:0; right:0; background:var(--navy); z-index:99; flex-direction:column; padding:16px 0; box-shadow:0 4px 12px rgba(0,0,0,0.2);
-    max-height: calc(100vh - 72px); overflow-y: auto; -webkit-overflow-scrolling: touch; }
-  .mobile-menu.open { display:flex; }
-  .mobile-menu a { color:rgba(255,255,255,0.85); font-size:16px; padding:14px 24px; border-bottom:1px solid rgba(255,255,255,0.1); font-weight:500; }
-  .mobile-menu-cta { background:var(--accent); color:#fff !important; margin:16px 24px 0; padding:14px 24px !important; border-radius:4px; text-align:center; font-weight:700 !important; border-bottom:none !important; }
-  /* ===== RESPONSIVE ===== */
-  @media (max-width: 768px) {
-    header { padding: 0 16px; }
-    .btn-nav-cta { display: none; }
-    .logo { font-size: 14px; white-space: normal; }
-    .hamburger { display: flex; }
-    html, body { width: 100%; max-width: 100%; }
-    .container { width: 100%; box-sizing: border-box; }
-    .logo span { font-size: 10px; padding: 2px 6px; margin-right: 6px; }
-    nav { display: none; }
-    .hero-h1 { font-size: 30px; }
-    .hero-lead { font-size: 16px; }
-    section { padding: 64px 0; }
-    .form-wrap { padding: 28px 20px; }
-    .footer-grid { grid-template-columns: 1fr; }
-  }
-
-  /* === スマホフォント調整 === */
-  @media (max-width: 768px) {
-    body { font-size: 16px; }
-    .section-title { font-size: 20px; font-weight: 700; }
-    .hero-h1 { font-size: 26px !important; }
-    h2 { font-size: 20px; }
-    h3 { font-size: 17px; }
-  }
-
-  /* 中間幅（タブレット横〜小型ノート）でヘッダーを1段に収める */
-  @media (min-width: 769px) and (max-width: 1180px) {
-    nav { gap: 14px; }
-    nav a { font-size: 13.5px; }
-    .logo { font-size: 15px; }
-    .logo span { font-size: 10px; padding: 3px 7px; margin-right: 8px; }
-    header { padding: 0 16px; }
-  }
-
-  /* ナビ7項目が1行に収まるのはレイアウト幅908px以上。メディアクエリはスクロールバーを
-     含む幅で判定されるため、従来型スクロールバー(15px)環境を考慮し923pxまでを
-     ハンバーガーに切り替える（908+15=923） */
-  @media (min-width: 769px) and (max-width: 923px) {
-    nav { display: none; }
-    .hamburger { display: flex; }
-  }
-  /* 狭い端末でロゴとハンバーガーが密着するのを防ぐ */
-  header { gap: 12px; }
-  .hamburger { flex-shrink: 0; }
-  .logo { min-width: 0; }
-
-  @media (max-width: 768px) { .container { padding: 0 16px; } }
-
-  /* 見出しの強制改行はPCでの改行位置指定。狭い画面では自然折返しに任せる */
-  @media (max-width: 768px) {
-    h1 br, h2 br, h3 br { display: none; }
-  }
-
-  /* 金額：数字と単位はそれぞれ意味のまとまりとして折り返す。
-     単位の途中や末尾1文字だけで割れないよう、単位を分割不可にする */
-  .price-amount span { white-space: nowrap; }
-  /* 見出しの末尾1文字が孤立するのを避ける（対応ブラウザのみ） */
-  .section-title, .hero-h1, .fv-catch, .price-label, .plan-card-header h3 {
-    text-wrap: pretty;
-    text-wrap: balance;
-  }
-
-  /* ヒーローのボタンから移動したとき、固定ヘッダー(72px)に見出しが隠れないようにする */
-  #form-section { scroll-margin-top: 88px; }
-  /* ヒーロー説明文とボタンの間隔 */
-  .hero-inner .btn-primary { margin-top: 20px; }
-  /* ヒーローのボタン（他ページの .btn-primary と同一定義） */
-  .btn-primary {
-    background: var(--accent);
-    color: #fff;
-    padding: 16px 30px;
-    border-radius: 6px;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    box-shadow: 0 4px 16px rgba(176,74,58,0.4);
-    transition: all 0.2s;
-    display: inline-block;
-  }
-  .btn-primary:hover { background: #9B4133; transform: translateY(-1px); }
-
-  /* ボタンの矢印が単独行に落ちないよう、狭い画面で左右を詰める */
-  @media (max-width: 400px) {
-    .btn-primary, .btn-outline, .btn-line { padding-left: 14px; padding-right: 14px; }
-  }
-  .nowrap-unit { white-space: nowrap; }
-
-  /* メールアドレスは1要素のまま1行に固定 */
-  .mail-nowrap { white-space: nowrap; }
-  /* 300px未満（想定外の極端な狭幅）では、はみ出しを避けて従来どおり折り返す */
-  @media (max-width: 299px) {
-    .mail-nowrap, .nowrap-unit { white-space: normal; }
-  }
-
-  /* =====================================================================
-     2026-11-14 リデザイン（トップと同じ見た目）を下層ページにも適用：罫線・余白・Noto Sans JP。色はアイスブルー＋紺、ボタンは藍紫
-     ===================================================================== */
-  :root {
-    --ink: #12263a;
-    --navy: #12263a;
-    --navy-dark: #0d1c2b;
-    --teal: #12263a;
-    --teal-light: #e6f0f8;
-    --accent: #D9472B;
-    --gray-bg: #f2f8fd;
-    --gray-line: #d2e2ee;
-    --text-sub: #526a80;
-  }
-  body { color: #1f3042; }
-  h1, h2, h3 { letter-spacing: 0.01em; }
-  section { padding: 88px 0; }
-  .container { max-width: 1040px; }
-  .footer-grid, .footer-bottom { max-width: 1040px; }
-
-  /* ヘッダー：すりガラス */
-  header {
-    background: rgba(255, 255, 255, 0.72);
-    -webkit-backdrop-filter: blur(16px) saturate(1.3);
-    backdrop-filter: blur(16px) saturate(1.3);
-    box-shadow: none; border-bottom: 1px solid rgba(210, 226, 238, 0.8);
-  }
-  .logo { color: var(--ink); }
-  .logo span:not(.logo-name) {
-    background: none; color: var(--text-sub); border-radius: 0;
-    padding: 0 14px 0 0; margin-right: 14px; border-right: 1px solid var(--gray-line);
-    font-size: 13px; font-weight: 600;
-  }
-  nav a { color: var(--ink); font-weight: 600; }
-  nav a:hover, nav a.active { color: var(--ink); border-bottom-color: var(--accent); }
-  .btn-nav-cta { border-radius: 2px; }
-  .hamburger span { background: var(--ink); }
-  .mobile-menu { background: rgba(255, 255, 255, 0.96); box-shadow: none; border-bottom: 1px solid var(--gray-line); }
-  .mobile-menu a { color: var(--ink); border-bottom-color: var(--gray-line); }
-  .mobile-menu-cta { color: #fff !important; border-radius: 2px; }
-
-  /* 見出し・ボタン */
-  .section-title { font-size: 34px; font-weight: 600; letter-spacing: 0.01em; margin-bottom: 40px; color: var(--ink); }
-  .section-title::after { display: none; }
-  .btn-primary { border-radius: 2px; box-shadow: none; }
-  .btn-primary:hover { transform: none; background: #BB3A22; }
-  .btn-nav-cta:hover { background: #BB3A22; }
-  .text-link { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; font-weight: 600; }
-  .body-p { font-size: 16px; line-height: 1.95; color: #2c3e50; margin-bottom: 18px; text-wrap: pretty; }
-  .body-p:last-child { margin-bottom: 0; }
-
-  /* ページ冒頭：単色→白へ抜ける淡い空色。装飾なし */
-  #page-hero {
-    background: linear-gradient(180deg, #e6f1fb 0%, #f4f9fe 62%, #ffffff 100%);
-    padding: 152px 0 72px; border-bottom: 0;
-  }
-  #page-hero::before { display: none; }
-  .hero-tag {
-    background: none; border: 0; border-radius: 0; padding: 0;
-    color: var(--accent); font-size: 15px; font-weight: 700; letter-spacing: 0.14em; margin-bottom: 28px;
-  }
-  .hero-h1 { color: var(--ink); font-size: 38px; font-weight: 650; line-height: 1.5; letter-spacing: 0; margin-bottom: 28px; }
-  .hero-lead { color: #34495c; font-size: 17px; line-height: 1.95; max-width: 760px; margin-bottom: 36px; text-wrap: pretty; }
-
-  /* 継続契約の意味：箱なし */
-  #benefits { background: #fff; }
-  .bullet-list li::before { display: none; }
-  .bullet-list li { padding-left: 0; }
-  .benefit-list { gap: 0; border-top: 1px solid var(--ink); }
-  .benefit-list li { padding: 22px 0; border-bottom: 1px solid var(--gray-line); font-size: 16px; line-height: 1.9; color: #2c3e50; }
-  .benefit-list li strong { color: var(--ink); font-size: 18px; font-weight: 600; margin-bottom: 8px; }
-
-  /* 契約の選び方・対応内容：色付きの箱をやめ、罫線の行にする */
-  #branch { background: var(--gray-bg); }
-  #whatwedo { background: #fff; }
-  .point-lead { color: #2c3e50; font-size: 16px; text-wrap: pretty; }
-  .point-box { background: none; border-radius: 0; border-top: 1px solid var(--ink); padding: 26px 0 30px; margin-bottom: 0; font-size: 16px; line-height: 1.95; color: #2c3e50; }
-  .point-box + .point-box { border-top-color: var(--gray-line); }
-  .point-box-title { font-size: 20px; font-weight: 600; color: var(--ink); margin-bottom: 12px; line-height: 1.6; }
-  .point-box a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; font-weight: 600; }
-  #whatwedo .point-box { padding: 22px 0 26px; }
-  #whatwedo .point-box-title { font-size: 18px; margin-bottom: 8px; }
-  @media (min-width: 901px) {
-    #whatwedo .container { display: block; }
-  }
-
-  /* 毎月の訪問で行うこと */
-  #visit { background: #fff; }
-  .visit-list { border-top: 1px solid var(--ink); margin-bottom: 28px; }
-  .visit-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--gray-line); }
-  .visit-row dt { font-weight: 600; color: var(--ink); font-size: 17px; }
-  .visit-row dd { color: #2c3e50; font-size: 16px; }
-  .visit-note { display: block; font-size: 14px; color: var(--text-sub); margin-top: 2px; }
-
-  /* 職場にお返しするもの */
-  #return { background: var(--gray-bg); }
-  .return-item { border-top: 1px solid var(--ink); padding: 28px 0 32px; }
-  .return-item + .return-item { border-top-color: var(--gray-line); }
-  .return-item h3 { font-size: 22px; font-weight: 600; color: var(--ink); line-height: 1.55; margin-bottom: 12px; text-wrap: balance; }
-  .return-item p { font-size: 16px; line-height: 1.95; color: #2c3e50; text-wrap: pretty; }
-
-  /* 休職・復職／実績 */
-  #stages { background: var(--gray-bg); }
-  #record { background: #fff; }
-
-  /* 契約プラン：紺帯のカードをやめ、罫線の区切りに */
-  #plans { background: var(--gray-bg); }
-  .plan-cards { gap: 0; }
-  .plan-card { border: 0; border-radius: 0; border-top: 1px solid var(--ink); overflow: visible; padding: 30px 0 36px; }
-  .plan-card + .plan-card { border-top-color: var(--gray-line); }
-  .plan-card-header { background: none; color: var(--ink); padding: 0 0 18px; }
-  .plan-card-header h3 { font-size: 22px; font-weight: 600; line-height: 1.55; margin-bottom: 6px; color: var(--ink); }
-  .plan-card-header p { color: var(--text-sub); font-size: 15px; }
-  .plan-card-body { padding: 0; }
-  .plan-price-row { background: none; border-radius: 0; padding: 0; margin-top: 0; }
-  .plan-price-label { color: var(--text-sub); }
-  .plan-price-item { color: #1f3042; font-size: 17px; line-height: 2.1; font-weight: 600; }
-  .plan-price-item p { font-weight: 400; font-size: 16px; line-height: 1.95; }
-  .plan-price-main { font-size: 24px; font-weight: 600; color: var(--ink); }
-
-  /* 契約までの流れ：丸数字をやめる */
-  #flow { background: #fff; }
-  .flow-step { gap: 20px; padding: 26px 0; border-bottom-color: var(--gray-line); }
-  .flow-step:first-child { border-top: 1px solid var(--ink); }
-  .flow-num { width: 32px; height: auto; background: none; color: var(--accent); border-radius: 0; font-size: 26px; font-weight: 600; justify-content: flex-start; line-height: 1.2; }
-  .flow-content h3 { font-size: 20px; font-weight: 600; color: var(--ink); }
-  .flow-content p { font-size: 16px; color: #2c3e50; text-wrap: pretty; }
-
-  /* FAQ：丸いQをやめ、罫線の一覧に */
-  #faq { background: var(--gray-bg); }
-  .faq-list { gap: 0; border-top: 1px solid var(--ink); }
-  .faq-item { background: none; box-shadow: none; border-radius: 0; border-bottom: 1px solid var(--gray-line); }
-  .faq-q { padding: 24px 0 10px; font-size: 18px; color: var(--ink); gap: 14px; font-weight: 600; }
-  .faq-q-mark { background: none; color: var(--accent); width: auto; height: auto; border-radius: 0; font-size: 24px; line-height: 1.3; margin-top: 0; font-weight: 600; }
-  .faq-a { padding: 0 0 26px 38px; font-size: 16px; color: #2c3e50; text-wrap: pretty; }
-  .faq-a a { color: var(--ink) !important; text-decoration-color: var(--accent) !important; text-underline-offset: 4px; }
-
-  /* 最後の相談：唯一の濃色の帯、左寄せ */
-  #cta { text-align: left; padding: 96px 0; }
-  #cta .section-title { color: #fff; margin-bottom: 20px; }
-  .cta-lead { margin-bottom: 36px; }
-
-  /* 左に見出し・右に本文（PCのみ） */
-  @media (min-width: 901px) {
-    .split > .container { display: grid; grid-template-columns: 340px minmax(0, 1fr); column-gap: 56px; align-items: start; }
-    .split > .container > .section-title { grid-column: 1; margin-bottom: 0; font-size: 30px; }
-    .split > .container > :not(.section-title) { grid-column: 2; }
-  }
-
-  /* タブレット・スマホ */
-  @media (max-width: 768px) {
-    #page-hero { padding: 104px 0 48px; }
-    .hero-h1 { font-size: 22px !important; }
-    .hero-h1 br { display: block; }
-    .hero-lead { font-size: 16px; }
-    .section-title { font-size: 24px; margin-bottom: 26px; }
-    section { padding: 60px 0; }
-    .visit-row { grid-template-columns: 1fr; gap: 4px; }
-    .point-box-title, .return-item h3, .plan-card-header h3 { font-size: 19px; }
-    .plan-price-main { font-size: 20px; }
-    .faq-q { font-size: 17px; }
-    .faq-a { padding: 0 0 22px 0; }
-    .plan-card-body { padding: 0; }
-    .plan-price-row { padding: 0; }
-    #cta { padding: 64px 0; }
-  }
-
-  /* --- フッター：濃紺をやめ、明るいアイスブルーに --- */
-  footer { background: #e6f0f8; color: var(--text-sub); border-top: 1px solid var(--gray-line); }
-  footer .footer-col-title { color: var(--ink); }
-  footer a { color: var(--text-sub); text-decoration: underline; text-decoration-color: rgba(18, 38, 58, 0.25); text-underline-offset: 3px; }
-  footer a:hover { color: var(--ink); text-decoration-color: var(--accent); }
-  .footer-bottom { border-top-color: rgba(18, 38, 58, 0.14); }
-  .footer-grid, .footer-bottom { max-width: 976px; }
-
-  /* --- 実績の数字：見出し(38px)と本文(17px)の間に収める --- */
-  .fv-fact { padding: 16px 0; gap: 0; }
-  .fv-fact strong { font-size: 24px; font-weight: 600; line-height: 1.5; letter-spacing: 0.02em; }
-  .fv-fact span { font-size: 14px; }
-
-  /* --- 行動ボタン：朱色のベタ塗りをやめ、濃紺の控えめなボタンに（朱色は差し色のみ） --- */
-  .btn-primary, .btn-nav-cta, .mobile-menu-cta {
-    background: #5149a3; color: #fff !important; box-shadow: none; border-radius: 2px;
-    font-weight: 600; letter-spacing: 0.06em;
-  }
-  .btn-primary { padding: 15px 28px; font-size: 15px; }
-  .btn-primary-lg { padding: 17px 40px; font-size: 16px; }
-  .btn-nav-cta { padding: 9px 20px; font-size: 14px; }
-  .btn-primary:hover, .btn-nav-cta:hover, .mobile-menu-cta:hover { background: #6a63bb; transform: none; }
-  #cta .btn-primary { background: #fff; color: #5149a3 !important; }
-  #cta .btn-primary:hover { background: #e6f0f8; }
-  @media (max-width: 768px) {
-    .fv-fact strong { font-size: 20px; }
-    .btn-primary { padding: 14px 22px; }
-    .btn-primary-lg { padding: 15px 24px; font-size: 15px; }
-  }
-
-  /* --- ヒーロー上のラベル：赤字をやめ、紺で大きく --- */
-  .fv-tag, .hero-tag { color: var(--ink); font-size: 20px; font-weight: 600; letter-spacing: 0.08em; margin-bottom: 22px; }
-  @media (max-width: 768px) { .fv-tag, .hero-tag { font-size: 16px; margin-bottom: 18px; } }
-
-  /* --- 書体：iPhone・Mac・Windowsのどれでも同じ見え方になるよう、Noto Sans JPを読み込む ---
-     見出しは中太(500)にして、画数の多い漢字が潰れないようにする。端末側の書体は代替として残す */
-  body { font-family: 'Noto Sans JP', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif; font-weight: 400; }
-  h1, h2, h3, .section-title, .fv-catch, .hero-h1, .doctor-name, .fv-fact strong,
-  .pain-card h3, .guide-card h3, .return-item h3, .plan-card-header h3, .point-box-title,
-  .flow-content h3, .start-item h3, .faq-q, .benefit-list li strong, .plan-price, .plan-price-main { font-weight: 500; }
-  .fv-catch, .hero-h1 { font-weight: 500; letter-spacing: 0.01em; }
-  .need-list li, .visit-row dt, .plan-row strong, .plan-price-item, .flow-num, .faq-q-mark { font-weight: 500; }
-  .btn-primary, .btn-outline, .btn-line, .btn-nav-cta, .mobile-menu-cta, .fv-tag, .hero-tag, nav a, .arrow { font-weight: 500; }
-  body, p, li, dd { letter-spacing: 0.01em; }
-
-  /* --- 小さい文字をまとめて上げる（補足・注記・ボタン・フッター） --- */
-  @media (min-width: 769px) { .logo span:not(.logo-name) { font-size: 14px; } }
-  .btn-nav-cta { font-size: 15px; }
-  .btn-line, .arrow, .service-link-card .arrow, .service-grid-3 .arrow { font-size: 16px; }
-  .plan-note { font-size: 16px; }
-  .plan-price small { font-size: 16px; }
-  .plan-tax, .visit-note, .plan-price-label, .doctor-name span { font-size: 15px; }
-  .plan-area { font-size: 16px; }
-  thead th, .cases-table-wrap thead th { font-size: 15px; }
-  footer .footer-col-title { font-size: 16px; }
-  footer div[style*="font-size:13px"] { font-size: 15px !important; }
-  .footer-bottom p, .footer-bottom a { font-size: 15px; }
-
-  /* --- 小見出し(h3)の大きさを全セクションで統一：PC 22px／スマホ 19px --- */
-  .pain-card h3, .guide-card h3, .guide-else h3, .strength-card-header h3,
-  .strength-card:first-child .strength-card-header h3, .start-item h3, .return-item h3,
-  .plan-card-header h3, .service-link-card h3, .point-box-title, .flow-content h3 { font-size: 22px; }
-  #whatwedo .point-box-title { font-size: 18px; }
-  @media (max-width: 768px) {
-    .pain-card h3, .guide-card h3, .guide-else h3, .strength-card-header h3,
-  .strength-card:first-child .strength-card-header h3, .start-item h3, .return-item h3,
-  .plan-card-header h3, .service-link-card h3, .point-box-title, .flow-content h3 { font-size: 19px; }
-    #whatwedo .point-box-title { font-size: 17px; }
-  }
-
-  /* --- 改行：文節の途中で割らない（見出し・リスト・本文）。未対応のブラウザでは従来どおり --- */
-  h1, h2, h3, p, li, dd, dt, .point-box-title, .faq-q, .faq-a, .need-list li, .fv-sub, .hero-lead {
-    word-break: auto-phrase; line-break: strict; overflow-wrap: anywhere;
-  }
-  h1, h2, h3, .point-box-title, .faq-q { text-wrap: balance; }
-  p, li, dd, .faq-a { text-wrap: pretty; }
-
-  /* --- 相談の入口：見出しを広く取り、説明とボタンを下・右に置く（見出しが狭い列で割れないように） --- */
-  @media (min-width: 901px) {
-    .guide-card {
-      grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "t b" "p b"; gap: 8px 48px; align-items: center;
-    }
-    .guide-card h3 { grid-area: t; }
-    .guide-card p { grid-area: p; max-width: 40em; }
-    .guide-card .btn-line { grid-area: b; align-self: center; }
-  }
-
-  /* --- 左の見出し列を少し広げ、見出しが文節の途中で割れないようにする --- */
-  @media (min-width: 901px) {
-    .split > .container { grid-template-columns: 380px minmax(0, 1fr); column-gap: 48px; }
-    .split > .container > .section-title { font-size: 28px; }
-  }
-
-  /* --- 左右の見出し列をやめ、全セクションを「見出しが上・本文が下」に統一。本文の幅は読みやすい長さに --- */
-  @media (min-width: 901px) {
-    .split > .container { display: block; }
-    .split > .container > .section-title { font-size: 34px; margin-bottom: 36px; }
-    .split > .container > :not(.section-title) { max-width: 800px; }
-    .split .section-title br { display: none; }
-  }
-
-  /* --- 下層ページ共通：英字・小見出しラベルは使わない（トップと同じ） --- */
-  .section-label { display: none; }
-
-  /* --- 副ボタン：明るい背景の上でも見えるよう、紺の枠線に --- */
-  .btn-outline { color: var(--ink); border: 1px solid var(--ink); border-radius: 2px; background: transparent; }
-  .btn-outline:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
-
-  /* --- 旧デザインの濃色ヒーロー用の白文字を、明るいヒーローで読める色に --- */
-  .hero-name-sub { color: var(--text-sub); }
-  .hero-badge { background: #fff; border: 1px solid var(--gray-line); color: var(--ink); border-radius: 2px; font-weight: 500; }
-  .hero-photo img { border-radius: 2px; box-shadow: none; }
-  #page-hero .hero-inner > div[style*="border-radius:50%"] { background: #fff !important; border-color: var(--gray-line) !important; }
-  #page-hero .hero-inner > div[style*="border-radius:50%"] span { color: var(--ink) !important; }
-  #page-hero .hero-inner[style*="center"] .hero-lead { margin-left: auto; margin-right: auto; }
-
-  /* --- プロフィールの資格欄：紺帯のカードをやめ、罫線の区切りに --- */
-  .profile-card { background: none; border-radius: 0; box-shadow: none; border-top: 1px solid var(--ink); }
-  .profile-card-header { background: none; color: var(--ink); padding: 24px 0 8px; }
-  .profile-card-header p { color: var(--text-sub); }
-  .profile-icon { display: none; }
-  .profile-card-body { padding-left: 0; padding-right: 0; }
-
-  /* --- 表：狭い画面で「対象」列が1文字幅に潰れないように --- */
-  .guide-table th:nth-child(2), .guide-table td:nth-child(2) { white-space: nowrap; }
-
-  /* --- お問い合わせフォーム：送信ボタンを藍紫、枠は細い罫線に --- */
-  .form-wrap { box-shadow: none; border: 1px solid var(--gray-line); border-radius: 2px; }
-  .btn-submit { background: #5149a3; border-radius: 2px; box-shadow: none; font-weight: 500; }
-  .btn-submit:hover { background: #6a63bb; transform: none; }
-  .form-group label .required { background: var(--ink); border-radius: 2px; font-weight: 500; }
-
-  /* --- 最後の相談欄：トップと同じく白地・藍紫ボタンに（2026-11-15） --- */
-  #cta { background: #fff; border-top: 1px solid var(--gray-line); }
-  #cta .section-title { color: var(--ink); }
-  #cta .cta-lead { color: var(--text-sub); }
-  #cta .btn-primary { background: #5149a3; color: #fff !important; }
-  #cta .btn-primary:hover { background: #433c8c; }
-</style>
-<style>
-  .choice-title { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
-  .choice-title .required { background: var(--accent); color: #fff; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 3px; margin-left: 8px; vertical-align: middle; }
-  .choice-groups { display: grid; gap: 14px; }
-  .choice-group { border: 1px solid var(--gray-line); border-radius: 6px; padding: 14px 18px 8px; margin: 0; }
-  .choice-group legend { font-size: 14px; font-weight: 700; color: var(--navy); padding: 0 6px; }
-  .choice-group legend span { font-weight: 500; color: var(--text-sub); margin-left: 10px; font-size: 13px; }
-  .choice-group-else { padding-top: 8px; }
-  .form-group .choice { display: flex; align-items: flex-start; gap: 10px; font-size: 16px; font-weight: 400; color: #2c2c2c; margin: 0; padding: 8px 0; cursor: pointer; }
-  .form-group .choice input { width: 18px; height: 18px; flex: none; margin: 4px 0 0; padding: 0; appearance: auto; accent-color: var(--navy); }
-  .form-group .choice small { display: block; font-size: 13px; color: var(--text-sub); margin-top: 2px; }
-</style>
-<style>
-  /* ロゴマーク（2026-11-22追加）：マークと文字を横に並べる */
-  .logo { display: flex; align-items: center; gap: 10px; }
-  .logo-mark { display: block; width: 36px; height: 36px; flex: none; }
-  /* メニューの「ストレスチェック／再分析」は2段で表示する */
-  nav a.nav-2line { line-height: 1.25; text-align: center; }
-  /* 8項目が1行に収まるのはレイアウト幅1055px以上。スクロールバー幅を見込み1075pxまでハンバーガーにする */
-  @media (min-width: 769px) and (max-width: 1075px) {
-    nav { display: none; }
-    .hamburger { display: flex; }
-  }
-  /* スマホ：横並びだと肩書きが細く折り返されるため、マークの右に肩書きと事務所名を2段で重ねる */
-  @media (max-width: 768px) {
-    .logo { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 10px; row-gap: 2px; }
-    .logo-mark { width: 28px; height: 28px; grid-row: 1 / span 2; }
-    .logo span:not(.logo-name) { justify-self: start; }
-  }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&family=Shippori+Mincho:wght@500;600&display=swap">
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
 <!-- HEADER -->
 <header>
   <a href="/" class="logo">
-  <img src="/images/logo-mark.svg" alt="" class="logo-mark" width="36" height="36">
-  <span>精神科医 × 産業医</span><span class="logo-name">メドワーク産業医事務所</span>
+    <img src="/images/logo-mark.svg" alt="" class="logo-mark" width="36" height="36">
+    <span class="logo-name">メドワーク産業医事務所</span>
   </a>
   <nav>
-    <a href="/service/advisor/">産業医契約</a>
-    <a href="/service/spot/"><span class="nowrap-unit">スポット</span>面談</a>
-    <a href="/service/training/">研修</a>
+    <div class="nav-group">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="navContract">産業医契約</button>
+      <div class="nav-sub" id="navContract">
+        <a href="/service/advisor/">嘱託産業医契約</a>
+        <a href="/service/small/">小規模事業場向け顧問契約</a>
+        <a href="/service/mental/">メンタルヘルス顧問契約</a>
+      </div>
+    </div>
+    <a href="/service/spot/">スポット面談</a>
+    <a href="/service/training/">研修・講話</a>
     <a href="/academy/" class="nav-2line">ストレスチェック<br>再分析</a>
     <a href="/fee/">料金</a>
-    <a href="/profile/"><span class="nowrap-unit">プロフィール</span></a>
-    <a href="/contact/" class="btn-nav-cta active">お問い合わせ</a>
+    <a href="/profile/">プロフィール</a>
+    <a href="/contact/" class="btn-nav-cta active" aria-current="page">お問い合わせ</a>
   </nav>
-  <button class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  <button type="button" class="hamburger" id="hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
 </header>
 <div class="mobile-menu" id="mobileMenu">
   <a href="/">ホーム</a>
-  <a href="/service/advisor/">産業医契約</a>
-  <a href="/service/spot/"><span class="nowrap-unit">スポット</span>面談</a>
-  <a href="/service/training/">研修</a>
+  <div class="mobile-group">
+    <p class="mobile-group-title">産業医契約</p>
+    <a href="/service/advisor/">嘱託産業医契約</a>
+    <a href="/service/small/">小規模事業場向け顧問契約</a>
+    <a href="/service/mental/">メンタルヘルス顧問契約</a>
+  </div>
+  <a href="/service/spot/">スポット面談</a>
+  <a href="/service/training/">研修・講話</a>
   <a href="/academy/">ストレスチェック再分析</a>
   <a href="/fee/">料金</a>
-  <a href="/profile/"><span class="nowrap-unit">プロフィール</span></a>
-  <a href="/contact/" class="mobile-menu-cta">お問い合わせ</a>
+  <a href="/profile/">プロフィール</a>
+  <a href="/contact/" class="mobile-menu-cta active" aria-current="page">お問い合わせ</a>
 </div>
 
-<!-- PAGE HERO -->
+<main>
 <section id="page-hero">
   <div class="container">
-    <div class="hero-inner">
-      <div class="hero-tag">産業医契約・スポット面談・研修</div>
-      <h1 class="hero-h1">お問い合わせ</h1>
-      <p class="hero-lead">産業医契約（嘱託・顧問）、スポット面談、研修・講話についてのお問い合わせを受け付けています。現在の産業医体制、休職・復職対応の課題、<span class="nowrap-unit">メンタル</span>不調者への対応、管理職からの相談状況などをお聞きし、貴社に必要な支援内容を整理します。復職面談などスポット面談のご相談は、初回30分を無料でお受けしています。</p>
-      <a href="#form-section" class="btn-primary">お問い合わせ<span class="nowrap-unit">フォームへ進む →</span></a>
-    </div>
+    <h1 class="ph">お問い合わせ</h1>
+    <p>通常、2営業日以内にご返信します。</p>
   </div>
 </section>
-
-<!-- WHAT YOU GET -->
-<section id="whatyouget">
-  <div class="container">
-    <h2 class="section-title">お問い合わせでご相談いただけること</h2>
-    <ul class="bullet-list">
-      <li>現在の課題の整理</li>
-      <li>産業医契約が必要かどうかの確認</li>
-      <li><span class="nowrap-unit">スポット</span>面談で対応できるかの確認</li>
-      <li>休職・復職対応の進め方の相談</li>
-      <li><span class="nowrap-unit">ラインケア</span>研修の内容相談</li>
-      <li>契約後の支援<span class="nowrap-unit">イメージ</span>の説明</li><li style="list-style:none;margin-top:12px;font-size:15px;color:#666;">事前に読んでいただくと相談が<span class="nowrap-unit">スムーズ</span>です：<a href="/fee/" class="nowrap-unit">料金・契約形態の選び方</a>／<a href="/fukushoku-mendan/" class="nowrap-unit">復職面談の流れ</a></li>
-    </ul>
-  </div>
-</section>
-
-<!-- FLOW -->
-<section id="flow">
-  <div class="container">
-    <h2 class="section-title">ご利用の流れ</h2>
-    <h3 class="flow-group">産業医契約（嘱託・顧問）・研修のお問い合わせ</h3>
-    <div class="flow-steps">
-      <div class="flow-step">
-        <div class="flow-num">1</div>
-        <div class="flow-content">
-          <h3>お問い合わせ</h3>
-          <p><span class="nowrap-unit">フォーム</span>よりご連絡ください。従業員規模、現在の課題、ご希望の内容をお知らせください。</p>
-        </div>
-      </div>
-      <div class="flow-step">
-        <div class="flow-num">2</div>
-        <div class="flow-content">
-          <h3>お打ち合わせ</h3>
-          <p>貴社の状況と課題、現在の産業医体制、ご要望をお聞きし、必要な支援内容を整理します。</p>
-        </div>
-      </div>
-      <div class="flow-step">
-        <div class="flow-num">3</div>
-        <div class="flow-content">
-          <h3>ご提案・お見積り</h3>
-          <p>従業員規模、訪問頻度、対応範囲をもとに、契約内容と料金をご提案します。</p>
-        </div>
-      </div>
-      <div class="flow-step">
-        <div class="flow-num">4</div>
-        <div class="flow-content">
-          <h3>契約締結・業務開始</h3>
-          <p>業務委託契約を締結後、産業医業務を開始します。</p>
-        </div>
-      </div>
-    </div>
-    <h3 class="flow-group">スポット面談（復職面談・メンタルヘルス面談・法定面談）のご相談</h3>
-    <div class="flow-steps">
-      <div class="flow-step">
-        <div class="flow-num">1</div>
-        <div class="flow-content">
-          <h3>お問い合わせ</h3>
-          <p><span class="nowrap-unit">フォーム</span>よりご連絡ください。</p>
-        </div>
-      </div>
-      <div class="flow-step">
-        <div class="flow-num">2</div>
-        <div class="flow-content">
-          <h3>初回30分 無料相談</h3>
-          <p>状況をお聞きし、どの面談が必要か、どう進めるかをご案内します。</p>
-        </div>
-      </div>
-      <div class="flow-step">
-        <div class="flow-num">3</div>
-        <div class="flow-content">
-          <h3>お見積り・面談の実施</h3>
-          <p>面談の内容と料金をご確認いただいたうえで、面談を行います。</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-  .flow-group { font-size: 19px; color: var(--navy); margin: 8px 0 20px; }
-  .flow-steps + .flow-group { margin-top: 48px; }
-</style>
-
-<!-- FORM -->
 <section id="form-section">
   <div class="container">
-    <h2 class="section-title">お問い合わせ<span class="nowrap-unit">フォーム</span></h2>
     <div class="form-wrap">
-      <p class="form-note">※ スポット面談の初回30分無料相談をご希望の方も、こちらの<span class="nowrap-unit">フォーム</span>からお申し込みください。折り返し<span class="nowrap-unit">メール</span>にてご連絡いたします。</p>
       <form action="https://formspree.io/f/xzdwvpzk" method="POST">
         <input type="hidden" name="_subject" value="【メドワーク産業医事務所】お問い合わせ">
         <input type="hidden" name="_next" value="https://medwork-sangyoui.jp/contact/thanks/">
         <input type="hidden" name="_captcha" value="false">
 
         <div class="form-group">
-          <label>会社名 <span class="required">必須</span></label>
-          <input type="text" name="company" placeholder="例：株式会社〇〇" required>
+          <label for="f-company">会社名 <span class="required">必須</span></label>
+          <input type="text" id="f-company" name="company" placeholder="例：株式会社〇〇" autocomplete="organization" required>
         </div>
-
         <div class="form-group">
-          <label>担当者名 <span class="required">必須</span></label>
-          <input type="text" name="name" placeholder="例：山田 太郎" required>
+          <label for="f-name">担当者名 <span class="required">必須</span></label>
+          <input type="text" id="f-name" name="name" placeholder="例：山田 太郎" autocomplete="name" required>
         </div>
-
         <div class="form-group">
-          <label><span class="nowrap-unit">メールアドレス</span> <span class="required">必須</span></label>
-          <input type="email" name="email" placeholder="例：info@example.co.jp" required>
+          <label for="f-email">メールアドレス <span class="required">必須</span></label>
+          <input type="email" id="f-email" name="email" placeholder="例：info@example.co.jp" autocomplete="email" required>
         </div>
-
         <div class="form-group">
-          <label>従業員規模</label>
-          <select name="employees">
+          <label for="f-employees">対象事業場の従業員数 <span class="required">必須</span></label>
+          <select id="f-employees" name="employees" required>
             <option value="" disabled selected>選択してください</option>
             <option value="50人未満">50人未満</option>
-            <option value="50〜99人">50〜99人</option>
-            <option value="100〜200人">100〜200人</option>
-            <option value="201〜499人">201〜499人</option>
-            <option value="500〜999人">500〜999人</option>
+            <option value="50〜199人">50〜199人</option>
+            <option value="200〜999人">200〜999人</option>
             <option value="1,000人以上">1,000人以上</option>
           </select>
         </div>
-
+        <fieldset class="form-group">
+          <legend>ご相談内容 <span class="required">必須</span></legend>
+          <label class="choice"><input type="radio" name="inquiry" value="嘱託産業医契約" required><span>嘱託産業医契約</span></label>
+          <label class="choice"><input type="radio" name="inquiry" value="メンタルヘルス顧問契約" required><span>メンタルヘルス顧問契約</span></label>
+          <label class="choice"><input type="radio" name="inquiry" value="小規模事業場向け顧問契約" required><span>小規模事業場向け顧問契約</span></label>
+          <label class="choice"><input type="radio" name="inquiry" value="スポット面談・相談" required><span>スポット面談・相談</span></label>
+          <label class="choice"><input type="radio" name="inquiry" value="研修・講話" required><span>研修・講話</span></label>
+          <label class="choice"><input type="radio" name="inquiry" value="その他・どれに当たるか分からない" required><span>その他・どれに当たるか分からない</span></label>
+        </fieldset>
         <div class="form-group">
-          <p class="choice-title">ご相談内容 <span class="required">必須</span></p>
-          <div class="choice-groups">
-            <fieldset class="choice-group">
-              <legend>産業医契約・サービスについて</legend>
-              <label class="choice"><input type="radio" name="inquiry" value="産業医契約（嘱託・顧問）について" required><span>産業医契約（嘱託・顧問）</span></label>
-              <label class="choice"><input type="radio" name="inquiry" value="既存の産業医体制へのメンタルヘルス対応の追加について"><span>今の産業医体制に、メンタルヘルス対応を追加したい</span></label>
-              <label class="choice"><input type="radio" name="inquiry" value="ラインケア研修・講話について"><span>ラインケア研修・講話</span></label>
-            </fieldset>
-            <fieldset class="choice-group">
-              <legend>スポット面談のご相談<span>初回30分無料</span></legend>
-              <label class="choice"><input type="radio" name="inquiry" value="復職面談（スポット）"><span>復職面談</span></label>
-              <label class="choice"><input type="radio" name="inquiry" value="メンタルヘルス相談・面談（スポット）"><span>メンタルヘルス相談・面談</span></label>
-              <label class="choice"><input type="radio" name="inquiry" value="法定面談（スポット）"><span>法定面談<small>長時間労働者・高ストレス者の面接指導、健康診断後の面談</small></span></label>
-            </fieldset>
-            <fieldset class="choice-group choice-group-else">
-              <label class="choice"><input type="radio" name="inquiry" value="その他・まだ決まっていない"><span>その他・どれに当たるか分からない</span></label>
-            </fieldset>
-          </div>
+          <label for="f-message">メッセージ（任意）</label>
+          <textarea id="f-message" name="message" placeholder="現在の状況や、具体的にお困りのことがあればご記入ください。"></textarea>
         </div>
-
-        <div class="form-group">
-          <label><span class="nowrap-unit">メッセージ</span>（任意）</label>
-          <textarea name="message" placeholder="現在の状況や、具体的にお困りのことがあればご記入ください。"></textarea>
-          <p class="form-note">※ご相談の対象となる方（従業員）の氏名は記入不要です。</p>
-        </div>
-
+        <p class="note">※従業員の氏名は記入しないでください。</p>
         <button type="submit" class="btn-submit">送信する →</button>
       </form>
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-grid">
     <div>
-      <div class="footer-col-title"><span class="nowrap-unit">メドワーク</span>産業医事務所</div>
-      <div style="font-size:13px; line-height:1.9;">
-        運営法人：<span class="nowrap-unit">メドワークアカデミー</span>合同会社<br>
-        代表者：菅谷 真之
-      </div>
+      <p class="footer-col-title">メドワーク産業医事務所</p>
+      <p>運営法人：<span class="nowrap-unit">メドワークアカデミー</span>合同会社<br>
+      代表者：菅谷 真之</p>
     </div>
     <div>
-      <div class="footer-col-title">所在地・対応<span class="nowrap-unit">エリア</span></div>
-      <div style="font-size:13px; line-height:1.9;">
-        所在地：大阪府堺市南区<br>
-        対応<span class="nowrap-unit">エリア</span>：大阪府内中心・<span class="nowrap-unit">オンライン</span>全国対応可<br>
-        → <a href="/area/">対応エリアの詳細</a>
-      </div>
+      <p class="footer-col-title">所在地・対応エリア</p>
+      <p>所在地：大阪府堺市南区<br>
+      対応エリア：大阪府内中心・<span class="nowrap-unit">オンライン</span>全国対応可<br>
+      → <a href="/area/">対応エリアの詳細</a></p>
     </div>
     <div>
-      <div class="footer-col-title">お問い合わせ</div>
-      <div style="font-size:13px; line-height:1.9;">
-        E-mail：<a href="mailto:contact@medwork-sangyoui.jp" class="mail-nowrap">contact@medwork-sangyoui.jp</a><br>
-        スポット面談は初回30分無料
-      </div>
+      <p class="footer-col-title">お問い合わせ</p>
+      <p>E-mail：<a href="mailto:contact@medwork-sangyoui.jp" class="mail-nowrap">contact@medwork-sangyoui.jp</a></p>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2026 <span class="nowrap-unit">メドワーク</span>産業医事務所 / <span class="nowrap-unit">メドワークアカデミー</span>合同会社</p>
-    <div style="display:flex; gap:16px; flex-wrap:wrap;"><a href="/fee/">料金・契約形態の選び方</a><a href="/guide/osaka-mental-health-sangyoui/">メンタルヘルスに強い産業医の選び方</a><a href="/fukushoku-mendan/">復職面談の流れ</a><a href="/privacy/"><span class="nowrap-unit">プライバシーポリシー</span></a></div>
+    <p>© 2026 メドワーク産業医事務所 / <span class="nowrap-unit">メドワークアカデミー</span>合同会社</p>
+    <div class="footer-links"><a href="/fee/">料金・契約形態の選び方</a><a href="/guide/osaka-mental-health-sangyoui/">メンタルヘルスに強い産業医の選び方</a><a href="/fukushoku-mendan/">復職面談の流れ</a><a href="/privacy/">プライバシーポリシー</a></div>
   </div>
 </footer>
 
-<script>
-  var hb=document.getElementById("hamburger"),mm=document.getElementById("mobileMenu");
-  if(hb&&mm){var setExp=function(){hb.setAttribute("aria-expanded",mm.classList.contains("open")?"true":"false");};hb.addEventListener("click",function(){mm.classList.toggle("open");setExp();});mm.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){mm.classList.remove("open");setExp();});});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mm.classList.contains("open")){mm.classList.remove("open");setExp();hb.focus();}});}
-</script>
+<script src="/js/site.js"></script>
 <script>
   window.addEventListener("pageshow",function(){var f=document.querySelector("form");if(f){f.reset();}});
 </script>
@@ -1035,5 +192,3 @@
 </script>
 </body>
 </html>
-
-<!-- redeploy trigger -->
